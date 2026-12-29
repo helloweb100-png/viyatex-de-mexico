@@ -35,6 +35,18 @@
     </linearGradient>
     <g id="hoja"><path d="M50 50C28 40 28 16 50 2C72 16 72 40 50 50Z" fill="url(#gHoja)"/><path d="M50 47C44 34 56 22 50 7" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" opacity=".85"/></g>
     <g id="hoja-l"><path vector-effect="non-scaling-stroke" d="M50 50C28 40 28 16 50 2C72 16 72 40 50 50Z"/><path vector-effect="non-scaling-stroke" d="M50 47C44 34 56 22 50 7"/></g>
+    <!-- Foto de productos del cliente, recortada sobre fondo claro -->
+    <linearGradient id="gFondo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#EEF4E6"/></linearGradient>
+    <radialGradient id="gSombra"><stop offset="0" stop-color="#0C3B24" stop-opacity=".28"/><stop offset="1" stop-color="#0C3B24" stop-opacity="0"/></radialGradient>
+    <clipPath id="cpArriba"><polygon points="0,175 6,172 22,174 27,190 33,198 36,193 60,193 64,205 67,192 72,189 108,189 112,195 115,205 117,176 124,173 174,173 180,178 181,195 184,195 184,125 190,119 226,119 231,125 232,176 252,178 258,184 262,200 268,190 272,176 296,175 297,125 303,120 340,120 346,127 347,177 352,190 357,195 358,126 364,121 398,121 404,127 405,165 413,165 414,128 420,122 452,122 457,128 458,150 463,150 465,115 471,110 508,110 514,116 515,180 522,180 524,135 527,104 534,99 570,99 576,105 577,135 582,184 593,184 597,135 601,104 608,99 647,99 653,105 654,135 658,200 672,200 678,160 682,131 688,126 724,126 729,132 730,155 735,165 737,132 743,127 778,127 783,133 784,160 788,170 789,203 800,203 801,190 808,186 858,186 864,192 867,208 878,208 882,192 890,186 938,186 944,192 946,208 950,215 950,325 937,328 937,370 0,358"/></clipPath>
+    <clipPath id="cpAbajo"><polygon points="0,840 5,828 8,795 16,788 24,795 28,815 34,800 36,772 48,756 56,740 66,730 80,718 92,706 105,702 120,704 130,712 142,712 150,705 162,708 172,716 190,716 196,700 208,697 214,701 217,735 224,735 224,654 232,646 241,645 242,633 250,628 281,627 283,604 295,597 335,596 346,603 348,644 378,643 385,650 386,690 391,690 394,676 405,672 417,674 420,690 433,690 435,669 445,664 458,665 462,680 471,680 475,674 496,674 500,682 502,665 510,661 524,662 528,670 529,682 541,682 543,710 553,710 555,680 567,678 568,605 573,591 583,586 605,586 615,593 619,602 619,679 630,678 645,680 650,695 655,682 668,678 685,679 690,690 702,690 707,680 736,678 742,688 752,690 757,680 790,679 800,688 803,710 820,708 845,712 850,725 856,722 880,722 898,728 902,745 918,748 938,755 946,765 948,780 946,905 936,918 936,956 0,958"/></clipPath>
+    <g id="fotoProductos">
+      <rect width="1010" height="1088" fill="url(#gFondo)"/>
+      <ellipse cx="500" cy="450" rx="490" ry="26" fill="url(#gSombra)"/>
+      <ellipse cx="500" cy="912" rx="490" ry="28" fill="url(#gSombra)"/>
+      <g transform="translate(30 77)"><image href="assets/img/productos-naturistas.webp" width="950" height="960" clip-path="url(#cpArriba)"/></g>
+      <g transform="translate(30 -47)"><image href="assets/img/productos-naturistas.webp" width="950" height="960" clip-path="url(#cpAbajo)"/></g>
+    </g>
   </defs>
   <symbol id="flor" viewBox="0 0 100 100">
     <use href="#hoja"/><use href="#hoja" transform="rotate(90 50 50)"/><use href="#hoja" transform="rotate(180 50 50)"/><use href="#hoja" transform="rotate(270 50 50)"/>
@@ -197,14 +209,15 @@
 <section class="caminos" id="caminos" aria-labelledby="caminos-t">
   <div class="container sec-head">
     <p class="eyebrow" data-reveal><span class="num">02</span> — Servicios</p>
-    <h2 id="caminos-t" data-lines><span class="ln"><span style="--i:0">Tres caminos hacia</span></span> <span class="ln"><span style="--i:1">tu <em class="grad">bienestar</em></span></span></h2>
+    <h2 id="caminos-t" data-lines><span class="ln"><span style="--i:0">Cuatro caminos hacia</span></span> <span class="ln"><span style="--i:1">tu <em class="grad">bienestar</em></span></span></h2>
     <p class="lead" data-reveal style="--d:.2s">Elige por dónde empezar. Todos arrancan igual: escuchándote.</p>
   </div>
   <div class="stack">
     <article class="camino c-1" style="--i:0" data-stack>
       <span class="camino__big" aria-hidden="true">01</span>
       <div class="camino__txt">
-        <h3>Una consulta que dura lo que tiene que durar.</h3>
+        <h3 class="camino__area">Consulta de Naturopatía</h3>
+        <p class="camino__lema">Una consulta que dura lo que tiene que durar.</p>
         <p>Naturópatas y homeópatas te escuchan, te revisan y arman contigo un plan natural: examen físico, toma de signos vitales y, cuando lo necesitas, analizador biocuántico.</p>
         <ul class="chips"><li>Examen físico</li><li>Signos vitales</li><li>Analizador biocuántico</li><li>Consulta homeopática</li></ul>
         <a class="btn btn--solid" href="#contacto" data-wa="Hola, quiero agendar mi consulta de naturopatía en VIYATEX">Estoy listo para mi consulta</a>
@@ -217,7 +230,8 @@
     <article class="camino c-2" style="--i:1" data-stack>
       <span class="camino__big" aria-hidden="true">02</span>
       <div class="camino__txt">
-        <h3>Come bien sin vivir a dieta.</h3>
+        <h3 class="camino__area">Consulta de Nutrición / Dietética</h3>
+        <p class="camino__lema">Come bien sin vivir a dieta.</p>
         <p>Nuestra nutrióloga diseña un plan según tu cuerpo, tu rutina y tus gustos. Sin fórmulas mágicas: hábitos que sí puedes sostener.</p>
         <ul class="chips"><li>Plan personalizado</li><li>Hábitos reales</li><li>Seguimiento</li></ul>
         <a class="btn btn--lima" href="#contacto" data-wa="Hola, quiero mi plan de nutrición en VIYATEX">Quiero mi plan de nutrición</a>
@@ -234,15 +248,28 @@
         <span class="dl l1">Energía</span><span class="dl l2">Equilibrio</span><span class="dl l3">Hábitos</span>
       </div>
     </article>
-    <article class="camino c-3" style="--i:2" data-stack>
+    <article class="camino c-4" style="--i:2" data-stack>
       <span class="camino__big" aria-hidden="true">03</span>
+      <div class="camino__txt">
+        <h3 class="camino__area">Terapias varias</h3>
+        <p>Tu especialista valora cuál tiene sentido para ti. Pregunta sin compromiso.</p>
+        <ul class="chips chips--foco"><li>Acupuntura</li><li>Terapia neural</li><li>Auriculoterapia</li><li>Psicoterapia (Flores de Bach)</li><li>Y más…</li></ul>
+        <a class="btn btn--solid" href="#contacto" data-wa="Hola, quiero agendar una terapia en VIYATEX">Quiero mi terapia</a>
+        <a class="link-u camino__link" href="#terapias">Ver todas las terapias</a>
+      </div>
+      <div class="camino__vis">
+        <img class="foto" src="assets/img/terapias-collage.jpg" data-speed="0.3" width="585" height="545" loading="lazy" alt="Collage de frascos, mortero y flores que representan las terapias naturales" style="object-position:30% 50%">
+      </div>
+    </article>
+    <article class="camino c-3" style="--i:3" data-stack>
+      <span class="camino__big" aria-hidden="true">04</span>
       <div class="camino__txt">
         <h3>Lo natural que necesitas, a tu alcance.</h3>
         <p>Productos naturistas al menudeo para ti y tu familia, y al mayoreo para tu tienda o consultorio. Pregunta por disponibilidad y precios.</p>
         <a class="btn btn--solid" href="#productos">Quiero ver los productos</a>
       </div>
       <div class="camino__vis">
-        <img class="foto tilt" src="assets/img/homeopatia-frascos.jpg" data-speed="0.3" width="440" height="500" loading="lazy" alt="Frascos de productos homeopáticos y naturistas junto a hierbas frescas" style="object-position:30% 50%">
+        <svg class="foto tilt" data-speed="0.3" viewBox="0 0 1010 1088" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Repisas con productos naturistas: cápsulas, geles, jarabes y goteros"><use href="#fotoProductos"/></svg>
       </div>
     </article>
   </div>
@@ -319,9 +346,9 @@
       <p class="lead" data-reveal style="--d:.2s">Tu especialista valora cuál tiene sentido para ti. Pregunta sin compromiso.</p>
     </div>
     <div class="bento">
-      <article class="tcard wide" data-reveal><svg class="ico" viewBox="0 0 48 48"><path d="M9 40L30 9M18 41L39 10M30 9l3 5M39 10l-3 5"/><circle cx="9" cy="40" r="1.500"/></svg><h3>Acupuntura</h3><p>Estimulación de puntos específicos con agujas finas, en un entorno tranquilo.</p></article>
-      <article class="tcard" data-reveal style="--d:.05s"><svg class="ico" viewBox="0 0 48 48"><path d="M15 32c-1-14 3-24 13-24s11 9 6 15c-4 4-6 5-6 11a6 6 0 0 1-12 0"/><path d="M22 18c0-4 6-4 6 0 0 3-4 3-4 7"/></svg><h3>Auriculoterapia</h3><p>Puntos del oído como vía para equilibrar todo el cuerpo.</p></article>
-      <article class="tcard" data-reveal style="--d:.1s"><svg class="ico" viewBox="0 0 48 48"><circle cx="24" cy="24" r="5"/><circle cx="8" cy="10" r="3"/><circle cx="40" cy="12" r="3"/><circle cx="10" cy="40" r="3"/><circle cx="40" cy="38" r="3"/><path d="M19.500 20L10 12M28.500 20.500L38 14M19.500 28L12 38M28.500 28L38 36"/></svg><h3>Terapia neural</h3><p>Enfoque orientado al manejo del dolor.</p></article>
+      <article class="tcard tcard--foco wide" data-reveal><svg class="ico" viewBox="0 0 48 48"><path d="M9 40L30 9M18 41L39 10M30 9l3 5M39 10l-3 5"/><circle cx="9" cy="40" r="1.500"/></svg><h3>Acupuntura</h3><p>Estimulación de puntos específicos con agujas finas, en un entorno tranquilo.</p></article>
+      <article class="tcard tcard--foco" data-reveal style="--d:.05s"><svg class="ico" viewBox="0 0 48 48"><path d="M15 32c-1-14 3-24 13-24s11 9 6 15c-4 4-6 5-6 11a6 6 0 0 1-12 0"/><path d="M22 18c0-4 6-4 6 0 0 3-4 3-4 7"/></svg><h3>Auriculoterapia</h3><p>Puntos del oído como vía para equilibrar todo el cuerpo.</p></article>
+      <article class="tcard tcard--foco" data-reveal style="--d:.1s"><svg class="ico" viewBox="0 0 48 48"><circle cx="24" cy="24" r="5"/><circle cx="8" cy="10" r="3"/><circle cx="40" cy="12" r="3"/><circle cx="10" cy="40" r="3"/><circle cx="40" cy="38" r="3"/><path d="M19.500 20L10 12M28.500 20.500L38 14M19.500 28L12 38M28.500 28L38 36"/></svg><h3>Terapia neural</h3><p>Enfoque orientado al manejo del dolor.</p></article>
       <article class="tcard imgc big" data-reveal>
         <img src="assets/img/terapias-collage.jpg" data-speed="0.3" data-zoom width="585" height="545" loading="lazy" alt="Collage de frascos, mortero y flores que representan las terapias naturales" style="object-position:30% 50%">
       </article>
@@ -331,7 +358,7 @@
       <article class="tcard" data-reveal><svg class="ico" viewBox="0 0 48 48"><circle cx="15" cy="30" r="8"/><circle cx="33" cy="30" r="8"/><circle cx="24" cy="14" r="6"/></svg><h3>Ozonoterapia</h3><p>Aplicación de ozono médico tras tu valoración.</p></article>
       <article class="tcard wide" data-reveal style="--d:.05s"><svg class="ico" viewBox="0 0 48 48"><path d="M16 5h16M20 5v7M28 5v7M17 12h14v20a7 7 0 0 1-14 0z"/><path d="M24 39v6M17 22h14"/></svg><h3>Sueroterapia</h3><p>Sueros específicos según tus necesidades.</p></article>
       <article class="tcard" data-reveal><svg class="ico" viewBox="0 0 48 48"><path d="M24 5l15 6v11c0 10-7 17-15 21C16 39 9 32 9 22V11z"/><path d="M17 24l5 5 9-10"/></svg><h3>Inmunoterapia</h3><p>Orientada a apoyar las defensas del organismo.</p></article>
-      <article class="tcard" data-reveal style="--d:.05s"><svg class="ico" viewBox="0 0 48 48"><path d="M24 40c-9-4-14-11-14-20 7 0 11 4 14 9 3-5 7-9 14-9 0 9-5 16-14 20z"/><path d="M24 40V17"/></svg><h3>Psicoterapia y flores de Bach</h3><p>Acompañamiento emocional con psicoterapia y esencias florales.</p></article>
+      <article class="tcard tcard--foco" data-reveal style="--d:.05s"><svg class="ico" viewBox="0 0 48 48"><path d="M24 40c-9-4-14-11-14-20 7 0 11 4 14 9 3-5 7-9 14-9 0 9-5 16-14 20z"/><path d="M24 40V17"/></svg><h3>Psicoterapia y flores de Bach</h3><p>Acompañamiento emocional con psicoterapia y esencias florales.</p></article>
       <article class="tcard" data-reveal style="--d:.1s"><svg class="ico" viewBox="0 0 48 48"><path d="M18 6h12v12h12v12H30v12H18V30H6V18h12z"/></svg><h3>Enfermería certificada</h3><p>Servicios de enfermería atendidos por personal certificado.</p></article>
       <article class="tcard cta-card wide" data-reveal>
         <svg class="cta-card__f" viewBox="0 0 100 100" aria-hidden="true"><use href="#flor-line"/></svg>
@@ -371,7 +398,7 @@
     </div>
     <div class="prod__vis" aria-hidden="false">
       <div class="prod__arco" data-reveal><img src="assets/img/mortero-hierbas.jpg" data-speed="0.4" width="612" height="1024" loading="lazy" alt="Mortero de bronce con hierbas medicinales sobre una mesa" style="object-position:20% 50%"></div>
-      <div class="prod__circ" data-speed="-0.6"><img src="assets/img/homeopatia-frascos.jpg" width="440" height="500" loading="lazy" alt="Frascos de productos homeopáticos con hierbas" style="object-position:30% 50%"></div>
+      <div class="prod__circ" data-speed="-0.6"><svg viewBox="200 495 460 460" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Geles corporales y jarabes naturistas"><use href="#fotoProductos"/></svg></div>
       <svg class="leaf lf-a" viewBox="0 0 100 100" aria-hidden="true"><use href="#hoja"/></svg>
       <svg class="leaf lf-b" viewBox="0 0 100 100" aria-hidden="true"><use href="#hoja"/></svg>
       <svg class="leaf lf-c" viewBox="0 0 100 100" aria-hidden="true"><use href="#hoja"/></svg>
@@ -389,9 +416,7 @@
       <div class="acc__it" data-reveal><h3><button class="acc__q" aria-expanded="false" aria-controls="a2" id="q2"><span>¿Dónde están y en qué horario atienden?</span><i class="plus" aria-hidden="true"></i></button></h3><div class="acc__a" id="a2" role="region" aria-labelledby="q2"><div><p>En Av. Ángel de la Independencia #22, Col. Metropolitana 2da Sección, Nezahualcóyotl. De lunes a viernes, de 9:00 a 18:00 h.</p></div></div></div>
       <div class="acc__it" data-reveal><h3><button class="acc__q" aria-expanded="false" aria-controls="a3" id="q3"><span>¿Qué incluye la consulta?</span><i class="plus" aria-hidden="true"></i></button></h3><div class="acc__a" id="a3" role="region" aria-labelledby="q3"><div><p>Examen físico y toma de signos vitales; según tu caso, también analizador biocuántico. Tu especialista te explica tu plan paso a paso.</p></div></div></div>
       <div class="acc__it" data-reveal><h3><button class="acc__q" aria-expanded="false" aria-controls="a4" id="q4"><span>¿Venden productos al mayoreo?</span><i class="plus" aria-hidden="true"></i></button></h3><div class="acc__a" id="a4" role="region" aria-labelledby="q4"><div><p>Sí, al mayoreo y al menudeo. Escríbenos y te compartimos disponibilidad y precios.</p></div></div></div>
-      <div class="acc__it" data-reveal><h3><button class="acc__q" aria-expanded="false" aria-controls="a5" id="q5"><span>¿Cuánto cuesta una consulta?</span><i class="plus" aria-hidden="true"></i></button></h3><div class="acc__a" id="a5" role="region" aria-labelledby="q5"><div><p>Depende del servicio. Pregúntanos por WhatsApp y te respondemos sin compromiso.</p></div></div></div>
-      <div class="acc__it" data-reveal><h3><button class="acc__q" aria-expanded="false" aria-controls="a6" id="q6"><span>¿La medicina natural reemplaza a mi médico?</span><i class="plus" aria-hidden="true"></i></button></h3><div class="acc__a" id="a6" role="region" aria-labelledby="q6"><div><p>Es un enfoque complementario. No sustituye la atención de urgencia ni debes suspender un tratamiento indicado sin consultarlo con tu médico.</p></div></div></div>
-    </div>
+      <div class="acc__it" data-reveal><h3><button class="acc__q" aria-expanded="false" aria-controls="a5" id="q5"><span>¿Cuánto cuesta una consulta?</span><i class="plus" aria-hidden="true"></i></button></h3><div class="acc__a" id="a5" role="region" aria-labelledby="q5"><div><p>Depende del servicio. Pregúntanos por WhatsApp y te respondemos sin compromiso.</p></div></div></div>    </div>
     <a class="link-u" href="#contacto" data-wa="Hola, tengo una duda sobre VIYATEX" data-reveal>¿Otra duda? Escríbenos <svg class="arr" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
   </div>
 </section>
